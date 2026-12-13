@@ -1,1 +1,1 @@
-This is my skidded menu most of the shit is made with ai and another menu called JupiterX idgaf if you hate me for skidding its just a menu for gtag copys ive been trying to make it for awhile just never had a pc so thats why it isnt a lib if i have time ill make a li versiom
+This is my skidded menu most of the shit is made with ai and another menu called JupiterX idgaf if you hate me for skidding its just a menu for gtag copys ive been trying to make it for awhile just never had a pc so thats why it isnt a lib if i have time ill make a lib versiom
